@@ -1,4 +1,5 @@
 ROBOTIC PARTS:
+
 •	Chassis: Aluminum plate 10 inches x 12 inches, 3mm thick
 •	Motor: Mount 3D printed Motor Mount, using Allen bolt & nuts M3 x 10
 •	Motor: DC gear motor with encoder 
